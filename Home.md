@@ -2,7 +2,7 @@
 
 Welcome to the Wiki webpage of Spartakus (Spark-clustering-notebook)! This Wiki webpage introduces somme clustering algorithms  and describes its current implementation in the software using Spark and Spark-notebook. 
 
-The Wiki page is currently is under initial construction, so come back soon. If you are interested in improving Spartacus (Spark-clustering-notebook) right now, contact us.
+The Wiki page is currently is under initial construction, so come back soon. If you are interested in improving Spartakus (Spark-clustering-notebook) right now, contact us.
 
 # **Authors of algorithms**
 * Mustapha LEBBAH
