@@ -5,7 +5,7 @@ Welcome to the Wiki webpage of Spartakus (Spark-clustering-notebook)! This Wiki 
 The Wiki page is currently is under initial construction, so come back soon. If you are interested in improving Spartakus (Spark-clustering-notebook) right now, contact us.
 
 # **Authors of algorithms**
-* Mustapha LEBBAH
+* [Mustapha LEBBAH](https://sites.google.com/site/lebbah/)
 Université Paris 13, Sorbonne Paris Cité,
 Laboratoire d'Informatique de Paris-Nord (LIPN),
 
