@@ -9,28 +9,28 @@ The Wiki page is currently is under initial construction, so come back soon. If 
 Université Paris 13, Sorbonne Paris Cité,
 Laboratoire d'Informatique de Paris-Nord (LIPN),
 
-* Hanane Azzag 
+* [Hanane Azzag](https://sites.google.com/site/haneneazzag/)
 Université Paris 13, Sorbonne Paris Cité,
 Laboratoire d'Informatique de Paris-Nord (LIPN),
 CNRS(UMR 7030),
 
-* Tarn Duong 
+* [Tarn Duong](http://www.mvstat.net/) 
 Université Paris 13, Sorbonne Paris Cité,
 Laboratoire d'Informatique de Paris-Nord (LIPN),
 CNRS(UMR 7030),
 
-* Tugdual Sarazin 
+* [Tugdual Sarazin](https://www.linkedin.com/in/tugdual-sarazin-8a45a3a1) 
 Smoke Watchers and LIPN
 
-* Mohammed Ghesmoune 
+* [Mohammed Ghesmoune](https://lipn.univ-paris13.fr/~ghesmoune/) 
 Université Paris 13, Sorbonne Paris Cité,
 Laboratoire d'Informatique de Paris-Nord (LIPN),
 
-* Gael Beck 
+* [Gael Beck](http://www.beckgael.fr/) 
 Université Paris 13, Sorbonne Paris Cité,
 Laboratoire d'Informatique de Paris-Nord (LIPN),
 
-    **Thanks to Data-Fellas http://www.data-fellas.guru/ (Andy Petrella and Xavier Tordoir) to help us to package the algorithms on spark-notebook **
+    **Thanks to [Data-Fellas](http://www.data-fellas.guru/) (Andy Petrella and Xavier Tordoir) to help us to package the algorithms on spark-notebook **
 
 # Publications
 * Mohammed Ghesmoune, Mustapha Lebbah, Hanene Azzag. Micro-Batching Growing Neural Gas for Clustering Data Streams using Spark Streaming. Procedia Computer Science journal  (2015) pp. 158-166. Doi 10.1016/j.procs.2015.07.290. Paper presented at  INNS Conference on Big Data, 8-10 August 2015 – San Francisco, USA) 
