@@ -5,29 +5,28 @@ Welcome to the Wiki webpage of Spartakus (Spark-clustering-notebook)! This Wiki 
 The Wiki page is currently is under initial construction, so come back soon. If you are interested in improving Spartakus (Spark-clustering-notebook) right now, contact us.
 
 # **Authors of algorithms**
-* [Mustapha LEBBAH](https://sites.google.com/site/lebbah/)
-
+* [Mustapha LEBBAH](https://sites.google.com/site/lebbah/).
 Université Paris 13, Sorbonne Paris Cité,
 Laboratoire d'Informatique de Paris-Nord (LIPN),
 
-* [Hanane Azzag](https://sites.google.com/site/haneneazzag/)
-Université Paris 13, Sorbonne Paris Cité,
-Laboratoire d'Informatique de Paris-Nord (LIPN),
-CNRS(UMR 7030),
-
-* [Tarn Duong](http://www.mvstat.net/) 
+* [Hanane Azzag](https://sites.google.com/site/haneneazzag/).
 Université Paris 13, Sorbonne Paris Cité,
 Laboratoire d'Informatique de Paris-Nord (LIPN),
 CNRS(UMR 7030),
 
-* [Tugdual Sarazin](https://www.linkedin.com/in/tugdual-sarazin-8a45a3a1) 
+* [Tarn Duong](http://www.mvstat.net/). 
+Université Paris 13, Sorbonne Paris Cité,
+Laboratoire d'Informatique de Paris-Nord (LIPN),
+CNRS(UMR 7030),
+
+* [Tugdual Sarazin](https://www.linkedin.com/in/tugdual-sarazin-8a45a3a1). 
 Smoke Watchers and LIPN
 
-* [Mohammed Ghesmoune](https://lipn.univ-paris13.fr/~ghesmoune/) 
+* [Mohammed Ghesmoune](https://lipn.univ-paris13.fr/~ghesmoune/). 
 Université Paris 13, Sorbonne Paris Cité,
 Laboratoire d'Informatique de Paris-Nord (LIPN),
 
-* [Gael Beck](http://www.beckgael.fr/) 
+* [Gael Beck](http://www.beckgael.fr/). 
 Université Paris 13, Sorbonne Paris Cité,
 Laboratoire d'Informatique de Paris-Nord (LIPN),
 
