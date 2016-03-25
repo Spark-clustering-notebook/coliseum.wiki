@@ -6,6 +6,7 @@ The Wiki page is currently is under initial construction, so come back soon. If 
 
 # **Authors of algorithms**
 * [Mustapha LEBBAH](https://sites.google.com/site/lebbah/)
+
 Université Paris 13, Sorbonne Paris Cité,
 Laboratoire d'Informatique de Paris-Nord (LIPN),
 
