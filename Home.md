@@ -6,29 +6,22 @@ The Wiki page is currently is under initial construction, so come back soon. If 
 
 # **Authors of algorithms**
 * [Mustapha LEBBAH](https://sites.google.com/site/lebbah/).
-Université Paris 13, Sorbonne Paris Cité,
-Laboratoire d'Informatique de Paris-Nord (LIPN),
+ Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13,
 
 * [Hanane Azzag](https://sites.google.com/site/haneneazzag/).
-Université Paris 13, Sorbonne Paris Cité,
-Laboratoire d'Informatique de Paris-Nord (LIPN),
-CNRS(UMR 7030),
+ Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
 * [Tarn Duong](http://www.mvstat.net/). 
-Université Paris 13, Sorbonne Paris Cité,
-Laboratoire d'Informatique de Paris-Nord (LIPN),
-CNRS(UMR 7030),
+ Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
 * [Tugdual Sarazin](https://www.linkedin.com/in/tugdual-sarazin-8a45a3a1). 
 Smoke Watchers and LIPN
 
 * [Mohammed Ghesmoune](https://lipn.univ-paris13.fr/~ghesmoune/). 
-Université Paris 13, Sorbonne Paris Cité,
-Laboratoire d'Informatique de Paris-Nord (LIPN),
+ Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
 * [Gael Beck](http://www.beckgael.fr/). 
-Université Paris 13, Sorbonne Paris Cité,
-Laboratoire d'Informatique de Paris-Nord (LIPN),
+ Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
     **Thanks to [Data-Fellas](http://www.data-fellas.guru/) (Andy Petrella and Xavier Tordoir) to help us to package the algorithms on spark-notebook **
 
