@@ -4,7 +4,7 @@ Welcome to the Wiki webpage of Spartakus (Spark-clustering-notebook)! This Wiki 
 
 The Wiki page is currently is under initial construction, so come back soon. If you are interested in improving Spartakus (Spark-clustering-notebook) right now, contact us.
 
-This research has been supported by the French Foundation FSN, PIA Grant Big data-Investissements d'Avenir.
+
 
 # **Authors of algorithms**
 * [Mustapha LEBBAH](https://sites.google.com/site/lebbah/).
