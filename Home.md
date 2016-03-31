@@ -1,6 +1,6 @@
 # Welcome to the coliseum wiki!
 
-Welcome to the Wiki webpage of Spartakus (Spark-clustering-notebook)! This Wiki webpage introduces somme clustering algorithms  and describes its current implementation in the software using [Spark](http://spark.apache.org/) and [Spark-notebook](http://spark-notebook.io/). 
+Welcome to the Wiki webpage of Spartakus (Spark-clustering-notebook)! This Wiki webpage introduces somme clustering algorithms  and describes its current implementation in the software using since 2012 [Spark](http://spark.apache.org/) and [Spark-notebook](http://spark-notebook.io/). 
 
 The Wiki page is currently is under initial construction, so come back soon. If you are interested in improving Spartakus (Spark-clustering-notebook) right now, contact us.
 
