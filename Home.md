@@ -4,6 +4,8 @@ Welcome to the Wiki webpage of Spartakus (Spark-clustering-notebook)! This Wiki 
 
 The Wiki page is currently is under initial construction, so come back soon. If you are interested in improving Spartakus (Spark-clustering-notebook) right now, contact us.
 
+Getting started (https://github.com/Spark-clustering-notebook/coliseum)
+
 
 
 # **Authors of algorithms**
