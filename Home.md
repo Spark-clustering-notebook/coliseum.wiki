@@ -33,7 +33,14 @@ Smoke Watchers and LIPN
 * Mohammed Ghesmoune, Mustapha Lebbah, and Hanane Azzag. A new growing neural gas for clustering data streams. Neural Networks, Special Issue on Neural Network Learning in Big Data, 2016. http://dx.doi.org/10.1016/j.neunet.2016.02.003
 * Mohammed Ghesmoune, Mustapha Lebbah, Hanene Azzag. Micro-Batching Growing Neural Gas for Clustering Data Streams using Spark Streaming. Procedia Computer Science journal  (2015) pp. 158-166. Doi 10.1016/j.procs.2015.07.290. Paper presented at  INNS Conference on Big Data, 8-10 August 2015 – San Francisco, USA) 
 * Mohammed Ghesmoune, Mustapha Lebbah, and Hanene Azzag. Clustering over data streams based on growing neural gas. In The Pacific-Asia Conference on Knowledge Discovery and Data Mining. PAKDD (2) 2015: 134-145.
-* Tugdual Sarazin, Hanane Azzag, Mustapha Lebbah. Modèle de Biclustering dans un paradigme "Mapreduce". In EGC 2015, vol. RNTI-E-28, pp.467-468
 * Tugdual Sarazin, Mustapha Lebbah, and Hanane Azzag. Biclustering using spark- mapreduce. In 2014 IEEE International Conference on Big Data, Big Data 2014, Washington, DC, USA, October 27-30, 2014, pages 58–60, 2014.
 * Tugdual Sarazin, Hanane Azzag, and Mustapha Lebbah. 2014. SOM Clustering Using Spark-MapReduce. In Proceedings of the 2014 IEEE International Parallel & Distributed Processing Symposium Workshops (IPDPSW '14). IEEE Computer Society, Washington, DC, USA, 1727-1734. DOI=10.1109/IPDPSW.2014.192 
-
+**French speaking conférence**
+* Mohammed Ghesmoune, Mustapha Lebbah and Hanane Azzag. G-Stream : une approche
+incrémentale pour le clustering de flux de données. In SFC 2015, 09-11 Septembre 2015, Nantes.
+* Mohammed Ghesmoune, Hanane Azzag and Mustapha Lebbah. Une nouvelle méthode
+topologique pour le clustering de flux de données. In COSI 2015, Coloque sur l’optimisation et
+les systèmes d’information, Oran, 01-03 Juin 2015.
+* Mohammed Ghesmoune, Mustapha Lebbah, Hanane Azzag. Clustering topologique pour
+le flux de données. In EGC 2015, vol. RNTI-E-28, pp.137-142.
+* Tugdual Sarazin, Hanane Azzag, Mustapha Lebbah. Modèle de Biclustering dans un paradigme "Mapreduce". In EGC 2015, vol. RNTI-E-28, pp.467-468
