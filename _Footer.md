@@ -2,7 +2,7 @@ If you publish material based on informations obtained from this web site, then,
 
 **Citation:**
 @misc{LIPN-SML2015 ,
-author = "M. Lebbah, H. Azzag, T. Duong. M. Ghesmoune, G. Beck",
+author = "M. Lebbah, H. Azzag, T. Duong. T. Sarazin, M. Ghesmoune, G. Beck",
 year = "2015",
 title = "Spark-Clustering-Notebook",
 url = "https://github.com/Spark-clustering-notebook/coliseum",
