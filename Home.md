@@ -30,7 +30,7 @@ Smoke Watchers and LIPN
     **Thanks to [Data-Fellas](http://www.data-fellas.guru/) (Andy Petrella and Xavier Tordoir) to help us to package the algorithms on spark-notebook **
 
 # Publications
-* (Accepté) Tarn Duong, Gael  Beck, Hanene Azzag, Mustapha Lebbah. Nearest neighbour estimators of density derivatives, with application to mean shift clustering. Pattern Recognition Letters 
+* (Accepted) Tarn Duong, Gael  Beck, Hanene Azzag, Mustapha Lebbah. Nearest neighbour estimators of density derivatives, with application to mean shift clustering. Pattern Recognition Letters 
 * Mohammed Ghesmoune, Mustapha Lebbah, and Hanane Azzag. A new growing neural gas for clustering data streams. Neural Networks, Special Issue on Neural Network Learning in Big Data, 2016. http://dx.doi.org/10.1016/j.neunet.2016.02.003
 * Mohammed Ghesmoune, Mustapha Lebbah, Hanene Azzag. Micro-Batching Growing Neural Gas for Clustering Data Streams using Spark Streaming. Procedia Computer Science journal  (2015) pp. 158-166. Doi 10.1016/j.procs.2015.07.290. Paper presented at  INNS Conference on Big Data, 8-10 August 2015 – San Francisco, USA) 
 * Mohammed Ghesmoune, Mustapha Lebbah, and Hanene Azzag. Clustering over data streams based on growing neural gas. In The Pacific-Asia Conference on Knowledge Discovery and Data Mining. PAKDD (2) 2015: 134-145.
