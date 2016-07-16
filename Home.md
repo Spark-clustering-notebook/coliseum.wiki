@@ -38,7 +38,7 @@ Smoke Watchers and LIPN
 * Tugdual Sarazin, Mustapha Lebbah, and Hanane Azzag. Biclustering using spark- mapreduce. In 2014 IEEE International Conference on Big Data, Big Data 2014, Washington, DC, USA, October 27-30, 2014, pages 58–60, 2014.
 * Tugdual Sarazin, Hanane Azzag, and Mustapha Lebbah. 2014. SOM Clustering Using Spark-MapReduce. In Proceedings of the 2014 IEEE International Parallel & Distributed Processing Symposium Workshops (IPDPSW '14). IEEE Computer Society, Washington, DC, USA, 1727-1734. DOI=10.1109/IPDPSW.2014.192 
 
-**French speaking conférences**
+**French speaking conferences**
 * Mohammed Ghesmoune, Mustapha Lebbah and Hanane Azzag. G-Stream : une approche
 incrémentale pour le clustering de flux de données. In SFC 2015, 09-11 Septembre 2015, Nantes.
 * Mohammed Ghesmoune, Hanane Azzag and Mustapha Lebbah. Une nouvelle méthode
