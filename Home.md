@@ -27,7 +27,7 @@ Smoke Watchers and LIPN
 * [Gael Beck](http://www.beckgael.fr/). 
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
-    **Thanks to [Data-Fellas](http://www.data-fellas.guru/) (Andy Petrella and Xavier Tordoir) to help us to package the algorithms on spark-notebook **
+    **Thanks to [Data-Fellas](http://www.data-fellas.guru/) (Andy Petrella and Xavier Tordoir) to help us to package the algorithms on [spark-notebook](http://spark-notebook.io/) **
 
 # Publications
 * Tarn Duong, Gael  Beck, Hanene Azzag, Mustapha Lebbah. Nearest neighbour estimators of density derivatives, with application to mean shift clustering. Pattern Recognition Letters (2016). http://dx.doi.org/10.1016/j.patrec.2016.06.021 
