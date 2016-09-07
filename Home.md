@@ -31,6 +31,7 @@ Smoke Watchers and LIPN
 
 # Publications
 * Tarn Duong, Gael  Beck, Hanene Azzag, Mustapha Lebbah. Nearest neighbour estimators of density derivatives, with application to mean shift clustering. Pattern Recognition Letters (2016). http://dx.doi.org/10.1016/j.patrec.2016.06.021 
+* Mohammed Ghesmoune, Mustapha Lebbah, and Hanane Azzag. (accepté) state-of-the-art on clustering data stream (invited paper). Big Data Analytics journal, 2016
 * (Accepted) Gael Beck, Tarn Duong, Hanene Azzag and Mustapha Lebbah. Distributed Mean Shift Clustering with Approximate Nearest Neighbours. IEEE WCCI-IJCNN 2016.
 * Mohammed Ghesmoune, Mustapha Lebbah, and Hanane Azzag. A new growing neural gas for clustering data streams. Neural Networks, Special Issue on Neural Network Learning in Big Data, 2016. http://dx.doi.org/10.1016/j.neunet.2016.02.003
 * Mohammed Ghesmoune, Mustapha Lebbah, Hanene Azzag. Micro-Batching Growing Neural Gas for Clustering Data Streams using Spark Streaming. Procedia Computer Science journal  (2015) pp. 158-166. Doi 10.1016/j.procs.2015.07.290. Paper presented at  INNS Conference on Big Data, 8-10 August 2015 – San Francisco, USA) 
