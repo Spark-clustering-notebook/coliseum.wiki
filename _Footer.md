@@ -6,4 +6,4 @@ author = "M. Lebbah, H. Azzag, T. Duong. T. Sarazin, M. Ghesmoune, G. Beck",
 year = "2015",
 title = "Spark-Clustering-Notebook",
 url = "https://github.com/Spark-clustering-notebook/coliseum",
-institution = " University of Paris 13" } 
+institution = "Paris 13 University" } 
