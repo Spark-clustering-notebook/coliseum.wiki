@@ -14,7 +14,7 @@ Getting started (https://github.com/Spark-clustering-notebook/coliseum)
 * [Hanane Azzag](https://sites.google.com/site/haneneazzag/).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
-* [Tarn Duong](http://www.mvstat.net/). 
+* [Tarn Duong](http://www.mvstat.net/tduong/). 
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
 * [Tugdual Sarazin](https://www.linkedin.com/in/tugdual-sarazin-8a45a3a1). 
