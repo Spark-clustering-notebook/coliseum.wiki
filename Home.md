@@ -7,8 +7,7 @@ The Wiki page is currently under initial construction, so come back soon. If you
 Getting started (https://github.com/Spark-clustering-notebook/coliseum)
 
 
-
-# **Authors of algorithms**
+# **Team**
 * [Mustapha LEBBAH](https://sites.google.com/site/lebbah/).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13,
 
@@ -21,13 +20,19 @@ Getting started (https://github.com/Spark-clustering-notebook/coliseum)
 * [Tugdual Sarazin](https://www.linkedin.com/in/tugdual-sarazin-8a45a3a1). 
 Smoke Watchers and LIPN
 
-* [Mohammed Ghesmoune](https://lipn.univ-paris13.fr/~ghesmoune/). 
+* [Mohammed Ghesmoune](https://lipn.univ-paris13.fr/~ghesmoune/).
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
 * [Gael Beck](http://www.beckgael.fr/). 
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
+* [Doan Nhat Quang] (https://sites.google.com/site/nqdoan/). ICT Lab, University of Science and Technology of Hanoi
+
+* [Quan Cao Anh] (Student at University of Science and Technology of Hanoi)
+
     **Thanks to [Data-Fellas](http://www.data-fellas.guru/) (Andy Petrella and Xavier Tordoir) to help us to package the algorithms on [spark-notebook](http://spark-notebook.io/) **
+
+
 
 # Publications
 * Tarn Duong, Gael  Beck, Hanene Azzag, Mustapha Lebbah. Nearest neighbour estimators of density derivatives, with application to mean shift clustering. Pattern Recognition Letters (2016). http://dx.doi.org/10.1016/j.patrec.2016.06.021 
