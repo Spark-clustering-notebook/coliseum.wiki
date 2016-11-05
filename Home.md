@@ -26,6 +26,8 @@ Smoke Watchers and LIPN
 * [Gael Beck](http://www.beckgael.fr/). 
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
+* Amine Chaibi, Data Scientist at Carrefour. 
+
 * [Doan Nhat Quang] (https://sites.google.com/site/nqdoan/). ICT Lab, University of Science and Technology of Hanoi
 
 * [Quan Cao Anh] Student at University of Science and Technology of Hanoi.
