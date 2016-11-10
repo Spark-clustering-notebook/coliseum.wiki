@@ -28,9 +28,10 @@ Smoke Watchers and LIPN
 
 * [Doan Nhat Quang] (https://sites.google.com/site/nqdoan/). ICT Lab, University of Science and Technology of Hanoi
 
-* [Quan Cao Anh] Student at University of Science and Technology of Hanoi.
+* In this project several student contributed: 
+Quan Cao Anh (USTH of Hanoi, 2016), Oscar ODIC (IUTV, 2014), Camille Gerin-Roze (2014), Victor Duvert (IUTV 2014), Aissa El Ouafi (IUTV 2014),  Hugo Driviere (IUTV, 2016), Omar Masmoudi (Tunis, 2015).
 
-    **Thanks to [Data-Fellas](http://www.data-fellas.guru/) (Andy Petrella and Xavier Tordoir) to help us to package the algorithms on [spark-notebook](http://spark-notebook.io/) **
+    ****Thanks to [Data-Fellas]**(http://www.data-fellas.guru/) (Andy Petrella and Xavier Tordoir) to help us to package the algorithms on [spark-notebook](http://spark-notebook.io/) **
 
 
 
