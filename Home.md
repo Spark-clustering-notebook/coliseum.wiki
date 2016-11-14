@@ -28,8 +28,9 @@ Smoke Watchers and LIPN
 
 * [Doan Nhat Quang] (https://sites.google.com/site/nqdoan/). ICT Lab, University of Science and Technology of Hanoi
 
-* Several students : 
-Quan Cao Anh (USTH of Hanoi, 2016), Omar Masmoudi (Tunis, 2015), Hugo Driviere (IUTV, 2016), Oscar ODIC (IUTV, 2013), Camille Gerin-Roze (2013), Victor Duvert (IUTV 2013), Aissa El Ouafi (IUTV 2013).
+* **Several students :** 
+* Quan Cao Anh (USTH of Hanoi, 2016), Omar Masmoudi (Tunis, 2015), Hugo Driviere (IUTV, 2016), Oscar ODIC (IUTV, 2013), Camille Gerin-Roze (2013), Victor Duvert (IUTV 2013), Aissa El Ouafi (IUTV 2013).
+*Amine Chaibi, Phd, Data scientist at Carrefour
 
      **Thanks to [Data-Fellas](http://www.data-fellas.guru/) (Andy Petrella and Xavier Tordoir) to help us to package the algorithms on [spark-notebook](http://spark-notebook.io/)** 
 
