@@ -8,7 +8,7 @@ Getting started (https://github.com/Spark-clustering-notebook/coliseum)
 
 
 # **Team**
-* [Mustapha LEBBAH](https://sites.google.com/site/lebbah/).
+* [Mustapha LEBBAH](https://sites.google.com/site/lebbah/). Resp.
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13,
 
 * [Hanane Azzag](https://sites.google.com/site/haneneazzag/).
