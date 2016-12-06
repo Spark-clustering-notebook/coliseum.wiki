@@ -33,7 +33,7 @@ Smoke Watchers and LIPN
 * Amine Chaibi, Phd, Data scientist at Carrefour
 * Rakia Jaziri, Phd, Assistant professor at Paris 8 
 
-     **Thanks to [Data-Fellas/Kensu](http://www.kensu.io/) (Andy Petrella and Xavier Tordoir) to help us to package the algorithms on [spark-notebook](http://spark-notebook.io/)** 
+     **Thanks to [Kensu](http://www.kensu.io/) (Andy Petrella and Xavier Tordoir) to help us to package the algorithms on [spark-notebook](http://spark-notebook.io/)** 
 
 
 
