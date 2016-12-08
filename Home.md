@@ -23,7 +23,7 @@ Getting started (https://github.com/Spark-clustering-notebook/coliseum)
  Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
 * [Gael Beck](http://www.beckgael.fr/). 
- Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
+ Phd student Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
 * [Doan Nhat Quang] (https://sites.google.com/site/nqdoan/). ICT Lab, University of Science and Technology of Hanoi
 
