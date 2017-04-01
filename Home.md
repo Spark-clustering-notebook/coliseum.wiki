@@ -25,7 +25,7 @@ Getting started (https://github.com/Spark-clustering-notebook/coliseum)
 * [Gael Beck](http://www.beckgael.fr/). 
  Phd student Computer Science Department (LIPN, CNRS(UMR 7030)) of the University of Paris 13
 
-* [Doan Nhat Quang] (https://sites.google.com/site/nqdoan/). ICT Lab, University of Science and Technology of Hanoi
+* [Doan Nhat Quang](https://sites.google.com/site/nqdoan/). ICT Lab, University of Science and Technology of Hanoi
 
 * **Several students :** 
 * Quan Cao Anh (USTH of Hanoi, 2016), Omar Masmoudi (Tunis, 2015), Hugo Driviere (IUTV, 2016), Oscar ODIC (IUTV, 2013), Camille Gerin-Roze (2013), Victor Duvert (IUTV 2013), Aissa El Ouafi (IUTV 2013).
