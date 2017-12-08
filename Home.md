@@ -37,6 +37,7 @@ Getting started (https://github.com/Spark-clustering-notebook/coliseum)
 
 
 # Publications
+* (to appear) Zaineb Chelly Dagdia, Christine Zarges, Gael Beck & Mustapha Lebbah, "A Distributed Rough Set Theory based Algorithm for an Efficient Big Data Pre-processing under the Spark Framework”. Proceedings of the IEEE Big DataConference, BigData'2017, Boston, December 11-14, 2017, Boston, MA, USA, IEEE. 
 * Tarn Duong, Gael  Beck, Hanene Azzag, Mustapha Lebbah. Nearest neighbour estimators of density derivatives, with application to mean shift clustering. Pattern Recognition Letters (2016). http://dx.doi.org/10.1016/j.patrec.2016.06.021 
 * Mohammed Ghesmoune, Mustapha Lebbah, and Hanane Azzag. [state-of-the-art on clustering data stream](http://rdcu.be/nena) (invited paper). Big Data Analytics journal, 2016
 * G. Beck, T. Duong, H. Azzag and M. Lebbah, "Distributed mean shift clustering with approximate nearest neighbours," 2016 International Joint Conference on Neural Networks (IJCNN), Vancouver, BC, 2016, pp. 3110-3115. doi: 10.1109/IJCNN.2016.7727595. http://ieeexplore.ieee.org/abstract/document/7727595/
