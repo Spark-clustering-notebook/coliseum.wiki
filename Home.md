@@ -47,8 +47,8 @@ Getting started (https://github.com/Spark-clustering-notebook/coliseum)
 * Tugdual Sarazin, Hanane Azzag, and Mustapha Lebbah. 2014. SOM Clustering Using Spark-MapReduce. In Proceedings of the 2014 IEEE International Parallel & Distributed Processing Symposium Workshops (IPDPSW '14). IEEE Computer Society, Washington, DC, USA, 1727-1734. DOI=10.1109/IPDPSW.2014.192 
 
 **French speaking conferences**
-* Gaël Beck, Hanane Azzag, Mustapha Lebbah, Tarn Duong. Mean-shift : Clustering scalable et distribué, pp.415-425
-* Zaineb Chelly Dagdia, Christine Zarges, Gaël Beck, Mustapha Lebbah. Nouveau Modèle de Sélection de Caractéristiques basé sur la Théorie des Ensembles Approximatifs pour les Données Massives, pp.377-378
+* Gaël Beck, Hanane Azzag, Mustapha Lebbah, Tarn Duong. Mean-shift : Clustering scalable et distribué, pp.415-425. EGC 2018
+* Zaineb Chelly Dagdia, Christine Zarges, Gaël Beck, Mustapha Lebbah. Nouveau Modèle de Sélection de Caractéristiques basé sur la Théorie des Ensembles Approximatifs pour les Données Massives, pp.377-378. EGC 2018 (Poster)
 * Mohammed Ghesmoune, Mustapha Lebbah and Hanane Azzag. G-Stream : une approche
 incrémentale pour le clustering de flux de données. In SFC 2015, 09-11 Septembre 2015, Nantes.
 * Mohammed Ghesmoune, Hanane Azzag and Mustapha Lebbah. Une nouvelle méthode
